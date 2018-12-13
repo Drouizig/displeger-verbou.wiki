@@ -1,5 +1,5 @@
  * **a1** : rummad ebet c'hoazh (da rummañ)
- * **d1**: verboù e -iñ pe -añ, hag all. (skouer : debriñ, pennrann: debr) https://br.wiktionary.org/wiki/Stagadenn:Displegadurio%C3%B9_brezhonek/debri%C3%B1
+ * **d1**: verboù reizh (n'int e rummad all ebet) (skouer : debriñ, pennrann: debr) https://br.wiktionary.org/wiki/Stagadenn:Displegadurio%C3%B9_brezhonek/debri%C3%B1
  * **d2**: verboù reizh gant ur bennrann dre -a, -o et -eu (skouer: kreñvaat, pennrann: kreñva) https://br.wiktionary.org/wiki/Stagadenn:Displegadurio%C3%B9_brezhonek/kre%C3%B1vaat
  * **d3**: verboù e -a (skouer : boueta, prennrann: bouet) https://br.wiktionary.org/wiki/Stagadenn:Displegadurio%C3%B9_brezhonek/boueta
  * **d4**: verboù e -iañ (skouer : glebiañ, pennrann: gleb) https://br.wiktionary.org/wiki/Stagadenn:Displegadurio%C3%B9_brezhonek/glebia%C3%B1
