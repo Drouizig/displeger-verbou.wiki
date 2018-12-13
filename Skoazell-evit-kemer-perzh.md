@@ -1,3 +1,10 @@
+Evit kemer perzh er raktres e c'hallit labourat war ar restr displeger_format.csv
+Displeget eo izeloc'h penaos digeriñ hag enrollañ ar restr-mañ gant Libreoffice.
+
+Ar restr-mañ a zo da glokaat evit an holl vannoù. Doujit ouzh an teuliadur evit ar rummadoù hag ar pennrannoù. Gallout a rit goulenn resisadurioù war github el lodenn "Issues" pe dre bostel da drouizig@drouizig.org.
+
+Ma n'hoc'h ket en ho aes gant github e c'hallit kas ho tegasadennoù dre al lodenn "Issues" pe dre bostel da drouizig@drouizig.org. Aesoc'h e vo enkorfañ ho tegasadennoù ma lakait anezho war-wel. Gallout a rit ivez kas al linennoù kemmet pe ouzhpennet hepken hag e vint enkorfet gant ar re all.
+
 # Digeriñ ur restr CSV e Libreoffice Calc
 
  * Digorit libreoffice calc
