@@ -7,7 +7,7 @@ Ma n'hoc'h ket en ho aes gant github e c'hallit kas ho tegasadennoù dre al lode
 
 Gallout a rit kas ho restr er mentrezh CSV (gant ur pik-skej evel dispartier, gwelet dindan) pe ODF.
 
-# Digeriñ ur restr CSV e Libreoffice Calc
+# Digeriñ hag enrollañ ur restr CSV e Libreoffice Calc
 
  * Digorit libreoffice calc
  * Digorit ar restr CSV evel ur restr all
