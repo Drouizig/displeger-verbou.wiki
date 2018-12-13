@@ -10,7 +10,7 @@ Ma n'hoc'h ket en ho aes gant github e c'hallit kas ho tegasadennoù dre al lode
  * Digorit libreoffice calc
  * Digorit ar restr CSV evel ur restr all
  * Goulennet e vo ganeoc'h penaos lenn ar restr gant ur prenestr diflugell
- * Gwiriekait emañ an talvoudoù da-heul er prenestr (al lodenn bouezusañ eo ar voest kevaskañ "Poent skej")
+ * Gwiriekait emañ an talvoudoù da-heul er prenestr (al lodenn bouezusañ eo ar voest kevaskañ "Pik skej")
 
 ![Digeriñ ur restr CSV e libreoffice](https://i.imgur.com/8Ju1qcl.png)
 
