@@ -12,9 +12,9 @@ Gallout a rit kas ho restr er mentrezh CSV (gant ur pik-skej evel dispartier, gw
  * Digorit libreoffice calc
  * Digorit ar restr CSV evel ur restr all
  * Goulennet e vo ganeoc'h penaos lenn ar restr gant ur prenestr diflugell
- * Gwiriekait emañ an talvoudoù da-heul er prenestr (al lodenn bouezusañ eo ar voest kevaskañ "Pik skej")
+ * Gwiriekait emañ an talvoudoù da-heul er prenestr. **Ar pouezusañ eo e vefe kevasket Pik-skej ha digevasket ar peurrest.**
 
-![Digeriñ ur restr CSV e libreoffice](https://i.imgur.com/8Ju1qcl.png)
+![Digeriñ ur restr CSV e libreoffice](https://imgur.com/fEpnCGol.png)
 
  * Setu! Graet eo, gallout a rit labourat war ar restr
 
